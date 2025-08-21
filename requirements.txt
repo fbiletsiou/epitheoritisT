@@ -1,0 +1,9 @@
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+streamlit
+pytest
+pytest-cov
+joblib
